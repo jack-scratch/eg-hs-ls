@@ -1,4 +1,4 @@
 module Main where
 
 main :: IO ()
-main = putStrLn "asdf"
+main = print [3..7]
